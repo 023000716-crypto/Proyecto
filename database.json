@@ -1,0 +1,32 @@
+[
+    {
+        "id": "f446b3b6-e699-47ed-a226-55fb1e54ed89",
+        "filename": "data/binaries\\f446b3b6-e699-47ed-a226-55fb1e54ed8920251126220103.bin",
+        "environment": "dev",
+        "status": "signed",
+        "uploaded_at": "2025-11-26T22:01:03.480279",
+        "signed_path": "C:\\Users\\camor\\OneDrive\\Escritorio\\final\\ProyectoFinal_Entrega\\ProyectoFinal_Entrega\\data\\signed\\signed_f446b3b6-e699-47ed-a226-55fb1e54ed8920251126220103.bin",
+        "signature": "0f472e03f609b24703638334f4f1917be04b3da074d3a081533d1d4ee4e619b8",
+        "timestamp": "2025-11-26T22:01:03.481246"
+    },
+    {
+        "id": "9dc2fcea-cb38-4e28-86e7-d7fff6c2d592",
+        "filename": "data/binaries\\9dc2fcea-cb38-4e28-86e7-d7fff6c2d59220251126220115.bin",
+        "environment": "prod",
+        "status": "signed",
+        "uploaded_at": "2025-11-26T22:01:15.316767",
+        "signed_path": "C:\\Users\\camor\\OneDrive\\Escritorio\\final\\ProyectoFinal_Entrega\\ProyectoFinal_Entrega\\data\\signed\\signed_9dc2fcea-cb38-4e28-86e7-d7fff6c2d59220251126220115.bin",
+        "signature": "0f472e03f609b24703638334f4f1917be04b3da074d3a081533d1d4ee4e619b8",
+        "timestamp": "2025-11-26T22:01:15.317707"
+    },
+    {
+        "id": "03851ead-35fb-422a-9cc1-f226b89f4012",
+        "filename": "data/binaries\\03851ead-35fb-422a-9cc1-f226b89f401220251126220827.bin",
+        "environment": "prod",
+        "status": "signed",
+        "uploaded_at": "2025-11-26T22:08:27.140439",
+        "signed_path": "C:\\Users\\camor\\OneDrive\\Escritorio\\final\\ProyectoFinal_Entrega\\ProyectoFinal_Entrega\\data\\signed\\signed_03851ead-35fb-422a-9cc1-f226b89f401220251126220827.bin",
+        "signature": "0f472e03f609b24703638334f4f1917be04b3da074d3a081533d1d4ee4e619b8",
+        "timestamp": "2025-11-26T22:08:27.141371"
+    }
+]
